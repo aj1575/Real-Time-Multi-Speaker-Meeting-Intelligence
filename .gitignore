@@ -52,3 +52,6 @@ credentials/
 smtp.env
 **/.smtp.env
 **/smtp.env
+# Cloud credentials
+gcp-key*.json
+*-sa-key.json
