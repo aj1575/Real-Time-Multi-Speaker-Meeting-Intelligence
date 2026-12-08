@@ -1,6 +1,9 @@
-# Reproducible sample configuration for the AMI Meeting Corpus.
-# This configuration is intended for local pipeline smoke testing.
-# Official diarization benchmark evaluation uses pyannote 2.1.
+# AMI Meeting Corpus configuration for local pipeline smoke testing.
+#
+# Official benchmark evaluation:
+#   Diarization: pyannote 2.1 (pyannote.audio 2.1.1)
+#   ASR: Whisper Large-v3
+#
 # Raw audio stays local under data/raw and must not be committed.
 
 project:
@@ -16,7 +19,6 @@ data:
   audio_path: data/raw/amicorpus/ES2002a/audio/ES2002a.Mix-Headset.wav
 
 pipeline:
-  # Automatically select CPU or CUDA based on availability.
   device: auto  # auto | cpu | cuda
 
   # Limit audio to 60 seconds for local smoke testing.
@@ -26,18 +28,17 @@ pipeline:
   diarization:
     backend: pyannote
 
-    # Pyannote 3.1 is retained for local pipeline smoke testing.
-    # Pyannote 2.1 is used for reproduced benchmark evaluation
-    # with pyannote.audio 2.1.1 in a separate GPU environment.
-    # Pinned dependencies: configs/pyannote21_environment.txt
+    # Pyannote 3.1 is retained for local smoke testing.
+    # Pyannote 2.1 is used for reproduced benchmark evaluation.
+    # Benchmark dependencies: configs/pyannote21_environment.txt
     model: pyannote/speaker-diarization-3.1
 
   asr:
     backend: whisper
 
-    # Whisper Tiny is selected for local smoke testing
-    # because of its lightweight architecture, fast inference,
-    # and lower computational requirements.
+    # Whisper Tiny is used for lightweight local smoke testing.
+    # Whisper Large-v3 is used for benchmark ASR evaluation
+    # and speaker attribution in notebook 03b.
     model: openai/whisper-tiny
     language: en
 
