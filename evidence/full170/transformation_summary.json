@@ -1,0 +1,28 @@
+{
+  "dataset": "AMI Meeting Corpus",
+  "sample_id": "ami_full_170",
+  "generated_at": "2026-12-05T07:48:17.593120+00:00",
+  "meetings": 170,
+  "annotation_files": 683,
+  "segments": 93051,
+  "active_speaker_meeting_pairs": 678,
+  "validation_issues": 12,
+  "invalid_timing_segments": 2,
+  "outside_audio_segments": 4,
+  "excluded_segments": 6,
+  "clipped_segments": 1,
+  "empty_annotation_files": 5,
+  "affected_meetings": [
+    "EN2002c",
+    "EN2003a",
+    "EN2005a",
+    "EN2009b",
+    "EN2009c",
+    "ES2011c",
+    "IN1001",
+    "TS3007c"
+  ],
+  "input_manifest": "gs://meeting-intelligence-data-514219/raw/ami_full_170/ami_full_170_manifest.json",
+  "annotation_archive": "gs://meeting-intelligence-data-514219/raw/ami_public_manual_1.6.2.zip",
+  "note": "Ground-truth speaker annotations, not model predictions. Original AMI audio and annotations were not modified."
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "AMI",
+  "sample_id": "ami_sample_v1",
+  "generated_at": "2026-12-05T07:28:24.289402+00:00",
+  "meetings": 1,
+  "segments": 277,
+  "speakers": 4,
+  "validation_issues": 0,
+  "input_manifest": "gs://meeting-intelligence-data-514219/raw/ami_sample.json",
+  "annotation_archive": "gs://meeting-intelligence-data-514219/raw/ami_public_manual_1.6.2.zip",
+  "segment_schema": [
+    "meeting_id",
+    "speaker",
+    "start",
+    "end",
+    "duration"
+  ],
+  "note": "Ground-truth AMI annotation segments, not model predictions."
+}

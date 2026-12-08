@@ -43,6 +43,12 @@ Thumbs.db
 .vscode/
 *.swp
 
-# Cloud credentials
-gcp-key*.json
-*-sa-key.json
+# Cloud Pipeline - sensitive credentials
+credentials/
+**/credentials/
+*-service-account.json
+*service-account-key*.json
+.smtp.env
+smtp.env
+**/.smtp.env
+**/smtp.env
