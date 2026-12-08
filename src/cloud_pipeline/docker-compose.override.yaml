@@ -3,9 +3,10 @@ services:
     env_file:
       - .smtp.env
     environment:
-      GOOGLE_APPLICATION_CREDENTIALS: /opt/airflow/credentials/airflow-service-account.json
+      GOOGLE_APPLICATION_CREDENTIALS: /opt/airflow/gcloud/application_default_credentials.json
+      GOOGLE_CLOUD_PROJECT: charming-league-514219-g4
     volumes:
-      - ./credentials/airflow-service-account.json:/opt/airflow/credentials/airflow-service-account.json:ro
+      - ${HOME}/.config/gcloud/application_default_credentials.json:/opt/airflow/gcloud/application_default_credentials.json:ro
 
   airflow-scheduler:
     env_file:
